@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch to discuss your project">
+  <title>Contact - Portfolio</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- hCaptcha -->
+  <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">Portfolio</a>
+      
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <nav>
+        <ul>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="section" style="padding-top: 120px;">
+    <div class="container">
+      <div class="contact-container">
+        
+        <div style="text-align: center; margin-bottom: var(--space-xl);">
+          <h1>Get in Touch</h1>
+          <p class="subheading" style="margin: 0 auto;">Whether you have a project in mind or just want to say hello, we'd love to hear from you.</p>
+        </div>
+
+        <!-- Contact Form -->
+        <!-- Replace YOUR_FORMSPREE_ID with your actual Formspree form ID -->
+        <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+          
+          <!-- Name Field -->
+          <div class="form-group">
+            <label for="name">Name <span style="color: var(--color-accent);">*</span></label>
+            <input 
+              type="text" 
+              id="name" 
+              name="name" 
+              required 
+              aria-required="true"
+              placeholder="Your name"
+            >
+          </div>
+
+          <!-- Email Field -->
+          <div class="form-group">
+            <label for="email">Email <span style="color: var(--color-accent);">*</span></label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              required 
+              aria-required="true"
+              placeholder="your.email@example.com"
+            >
+          </div>
+
+          <!-- Subject Field -->
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input 
+              type="text" 
+              id="subject" 
+              name="subject" 
+              placeholder="What's this about?"
+            >
+          </div>
+
+          <!-- Message Field -->
+          <div class="form-group">
+            <label for="message">Message <span style="color: var(--color-accent);">*</span></label>
+            <textarea 
+              id="message" 
+              name="message" 
+              required 
+              aria-required="true"
+              placeholder="Tell us about your project or inquiry..."
+            ></textarea>
+          </div>
+
+          <!-- hCaptcha -->
+          <!-- Replace YOUR_HCAPTCHA_SITE_KEY with your actual hCaptcha site key -->
+          <div class="h-captcha" data-sitekey="YOUR_HCAPTCHA_SITE_KEY"></div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: var(--space-md);">
+            Send Message
+          </button>
+
+        </form>
+
+        <!-- Additional Contact Info -->
+        <div style="text-align: center; margin-top: var(--space-xl); padding-top: var(--space-xl); border-top: 1px solid var(--color-border);">
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-sm);">
+            Prefer email? Reach us directly at<br>
+            <a href="mailto:hello@portfolio.com" style="color: var(--color-accent); text-decoration: underline;">hello@portfolio.com</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text">&copy; 2024 Portfolio. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

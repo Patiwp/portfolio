@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about our design philosophy and approach">
+  <title>About - Portfolio</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">Portfolio</a>
+      
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <nav>
+        <ul>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="section" style="padding-top: 120px;">
+    <div class="container">
+      <div class="about-grid">
+        
+        <!-- Left: Image -->
+        <div class="about-image">
+          <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+            <defs>
+              <linearGradient id="aboutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#e8e4df;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#c7beb3;stop-opacity:1" />
+              </linearGradient>
+            </defs>
+            <rect width="300" height="400" fill="url(#aboutGrad)"/>
+            <circle cx="150" cy="120" r="60" fill="#b8ae9f" opacity="0.4"/>
+            <rect x="75" y="250" width="150" height="100" fill="#ddd5ca" opacity="0.3" rx="10"/>
+          </svg>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="about-content">
+          <h1>About</h1>
+          
+          <p>We are a small design studio based in Northern Europe, dedicated to creating thoughtful and enduring work for clients who value quality and attention to detail.</p>
+          
+          <p>Our approach combines strategic thinking with creative excellence. We believe that great design emerges from deep understanding—of context, audience, and purpose. Each project is an opportunity to craft something meaningful and lasting.</p>
+          
+          <p>With backgrounds spanning graphic design, typography, and digital media, we bring a multidisciplinary perspective to every challenge. We work closely with clients, fostering collaborative relationships built on trust and mutual respect.</p>
+          
+          <p>Our work has been recognized by industry publications and has helped clients stand out in competitive markets. But what matters most to us is creating work that our clients are proud to share with the world.</p>
+          
+          <h3 style="margin-top: var(--space-xl);">Services</h3>
+          <p>Brand Identity & Strategy<br>
+          Editorial Design<br>
+          Digital Experience Design<br>
+          Typography & Custom Lettering<br>
+          Packaging Design<br>
+          Art Direction</p>
+          
+          <h3 style="margin-top: var(--space-xl);">Recognition</h3>
+          <p>Featured in Design Annual 2023<br>
+          Nominated for Typography Award 2022<br>
+          Selected for International Design Exhibition 2021</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+        <h2>Let's create something together</h2>
+        <p style="margin-bottom: var(--space-lg);">We're always interested in hearing about new projects and opportunities to collaborate with thoughtful brands.</p>
+        <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text">&copy; 2024 Portfolio. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

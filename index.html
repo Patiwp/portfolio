@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Minimalist portfolio showcasing creative work and design expertise">
+  <title>Portfolio - Creative Design & Development</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">Portfolio</a>
+      
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <nav>
+        <ul>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Left: Content -->
+        <div class="hero-content">
+          <h1 class="hero-title">Crafting elegant digital experiences</h1>
+          <p class="subheading">A design studio focused on thoughtful branding, digital products, and editorial design for discerning clients.</p>
+          <a href="work.html" class="btn btn-primary">View Work</a>
+        </div>
+        
+        <!-- Right: Image -->
+        <div class="hero-image-container">
+          <!-- Placeholder abstract image - replace with actual image -->
+          <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+            <defs>
+              <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#e8e4df;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#d4cfc7;stop-opacity:1" />
+              </linearGradient>
+            </defs>
+            <rect width="400" height="500" fill="url(#grad1)"/>
+            <circle cx="120" cy="150" r="80" fill="#c7beb3" opacity="0.4"/>
+            <circle cx="300" cy="350" r="120" fill="#ddd5ca" opacity="0.3"/>
+            <rect x="50" y="280" width="150" height="150" fill="#b8ae9f" opacity="0.2" rx="20"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Logos / Name Strip -->
+  <section class="clients">
+    <div class="container">
+      <div class="clients-grid">
+        <div class="client-name">Studio Name</div>
+        <div class="client-name">Creative Co</div>
+        <div class="client-name">Design Lab</div>
+        <div class="client-name">Brand House</div>
+        <div class="client-name">Art Collective</div>
+        <div class="client-name">Digital Studio</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Work Preview Section -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center mb-lg">Selected Work</h2>
+      <div class="work-grid">
+        <!-- Work Item 1 -->
+        <article class="work-item">
+          <a href="work.html">
+            <div class="work-image">
+              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <rect width="800" height="500" fill="#f0ebe6"/>
+                <circle cx="400" cy="250" r="120" fill="#d4cfc7" opacity="0.6"/>
+                <rect x="200" y="150" width="400" height="200" fill="#e8e4df" opacity="0.4" rx="10"/>
+              </svg>
+            </div>
+            <h3 class="work-title">Brand Identity</h3>
+            <p class="work-description">Visual identity system for contemporary lifestyle brand</p>
+          </a>
+        </article>
+
+        <!-- Work Item 2 -->
+        <article class="work-item">
+          <a href="work.html">
+            <div class="work-image">
+              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <rect width="800" height="500" fill="#e8e4df"/>
+                <rect x="100" y="100" width="250" height="300" fill="#c7beb3" opacity="0.5" rx="8"/>
+                <rect x="450" y="150" width="250" height="200" fill="#ddd5ca" opacity="0.6" rx="8"/>
+              </svg>
+            </div>
+            <h3 class="work-title">Editorial Design</h3>
+            <p class="work-description">Art direction and layout for quarterly publication</p>
+          </a>
+        </article>
+
+        <!-- Work Item 3 -->
+        <article class="work-item">
+          <a href="work.html">
+            <div class="work-image">
+              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
+                <rect width="800" height="500" fill="#ddd5ca"/>
+                <circle cx="200" cy="350" r="100" fill="#b8ae9f" opacity="0.5"/>
+                <circle cx="600" cy="200" r="80" fill="#c7beb3" opacity="0.6"/>
+                <rect x="300" y="180" width="200" height="150" fill="#e8e4df" opacity="0.4" rx="15"/>
+              </svg>
+            </div>
+            <h3 class="work-title">Digital Experience</h3>
+            <p class="work-description">Interactive website for cultural institution</p>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text">&copy; 2024 Portfolio. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
